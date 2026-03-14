@@ -1,12 +1,14 @@
 // src/components/Hero.tsx
 import React from "react";
-
+import ProfileCard from "./Profile";
+import { Github, Linkedin, Mail } from "lucide-react";
+import { Mouse, ChevronDown } from "lucide-react";
 const Hero: React.FC = () => {
   return (
     <div className="hero min-h-screen bg-lime-300 text-black relative overflow-hidden">
 
       {/* subtle grid */}
-      <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#00000022_1px,transparent_1px)] [background-size:40px_40px]" />
+      <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#00000022_1px,transparent_1px)] bg-size-[40px_40px]" />
 
       {/* HUGE background text (anti-design element) */}
       <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
@@ -16,7 +18,7 @@ const Hero: React.FC = () => {
       </div>
 
       {/* floating gradient blob */}
-      <div className="absolute -top-32 -left-32 w-[500px] h-[500px] bg-pink-400 rounded-full blur-[140px] opacity-30 animate-pulse" />
+      <div className="absolute -top-32 -left-32 w-125 h-125 bg-pink-400 rounded-full blur-[140px] opacity-30 animate-pulse" />
 
       <div className="hero-content container mx-auto px-6 pt-24 pb-32 grid lg:grid-cols-2 gap-16 relative z-10">
 
@@ -41,46 +43,44 @@ const Hero: React.FC = () => {
           </p>
 
           {/* socials */}
-          <div className="flex gap-8 mt-12 text-3xl">
-            <a
-              href="https://github.com/"
-              className="hover:scale-125 transition-transform"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              💻
-            </a>
+          <div className="flex gap-8 mt-12">
 
-            <a
-              href="https://linkedin.com/"
-              className="hover:scale-125 transition-transform"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              🔗
-            </a>
+  <a
+    href="https://github.com/"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="p-3 rounded-full border border-black/30 hover:bg-black hover:text-lime-300 transition-all hover:scale-110"
+  >
+    <Github size={26} />
+  </a>
 
-            <a
-              href="mailto:abhaytiwari8807qp@gmail.com"
-              className="hover:scale-125 transition-transform"
-            >
-              ✉️
-            </a>
-          </div>
+  <a
+    href="https://linkedin.com/"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="p-3 rounded-full border border-black/30 hover:bg-black hover:text-lime-300 transition-all hover:scale-110"
+  >
+    <Linkedin size={26} />
+  </a>
+
+  <a
+    href="mailto:abhaytiwari8807qp@gmail.com"
+    className="p-3 rounded-full border border-black/30 hover:bg-black hover:text-lime-300 transition-all hover:scale-110"
+  >
+    <Mail size={26} />
+  </a>
+
+</div>
         </div>
 
         {/* RIGHT */}
         <div className="relative group">
 
-          <img
-            src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=800&auto=format&fit=crop"
-            alt="Data analytics workspace"
-            className="w-full rounded-3xl shadow-2xl border-8 border-white object-cover aspect-[4/5]
-            transition-transform duration-700 group-hover:scale-105"
-          />
+  <ProfileCard />
+
 
           {/* floating card */}
-          <div className="absolute -bottom-10 right-6 md:right-12 bg-white p-7 rounded-3xl max-w-xs shadow-xl text-lg font-medium leading-tight
+          <div className="absolute -bottom-28 right-16 md:right-12 bg-white p-7 rounded-3xl max-w-xs shadow-xl text-lg font-medium leading-tight
           transition-transform duration-500 group-hover:-translate-y-2">
 
             Turning raw data into
@@ -94,10 +94,16 @@ const Hero: React.FC = () => {
       </div>
 
       {/* scroll indicator */}
-      <div className="absolute bottom-10 left-1/2 flex flex-col items-center text-sm tracking-widest">
-        <span>SCROLL</span>
-        <div className="w-0.5 h-12 bg-black mt-2 animate-pulse" />
-      </div>
+       <div className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center text-xs tracking-widest">
+
+  <Mouse className="opacity-80" size={26} />
+
+  <ChevronDown
+    size={20}
+    className="mt-2 animate-bounce"
+  />
+
+</div>
 
       {/* keyframes */}
       <style>

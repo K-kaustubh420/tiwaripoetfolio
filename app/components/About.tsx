@@ -54,18 +54,13 @@ const About: React.FC = () => {
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
             <div className="relative w-80 h-80 md:w-96 md:h-96 group">
 
-              {/* rotating outer text */}
-              <div className="absolute inset-0 flex items-center justify-center text-lime-400 font-bold text-xs md:text-sm tracking-[0.35em] opacity-80 animate-spin-slow">
-                PYTHON • ML • DATA • ANALYTICS • SQL • AI • PYTHON • ML • DATA •
-                ANALYTICS •
-              </div>
 
               {/* circle */}
               <div className="absolute inset-4 border-8 border-lime-400 rounded-full flex items-center justify-center overflow-hidden bg-emerald-900">
 
                 <img
-                  src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600&auto=format&fit=crop"
-                  alt="Data science workspace"
+                  src="/about.jpeg"
+                  alt="My photo"
                   className="w-4/5 h-4/5 object-contain transition-transform duration-700 group-hover:scale-110"
                 />
               </div>
